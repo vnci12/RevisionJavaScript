@@ -141,5 +141,8 @@ for(let couple of couplesMap) {
   console.log(couplesMap)
 };
 
+//récuperation de la valeur
 let valeurs = mapVetements.values();
 console.log("valeursnmap :", valeurs)
+
+//la boucle for() recupere chaque valeur individuellement
