@@ -108,4 +108,38 @@ let mapVetements = new Map([
   ["chemise" , 200],
   ["robes" , 300],
   ["salouva" , 250]
-])
+]);
+console.log("mapVetement Initial :", mapVetements);
+//j'utilise des getters et setters pour manipuler la map
+//getter(anglais) signifie accesseur. il permet d'accéder à la map.
+//pour acceder, j'utilise la méthode get().
+console.log("il ya", mapVetements.get("t-shirt"), "t-shirt");
+
+//Setter(anglais) signifie modifieur.
+//Il permet de modifier le couple dans la map ou d'ajouter un nouveau 
+//pour modifier, j'utilise la méthode 
+mapVetements.set("pantalon", 150);
+
+console.log("mapVetements modifier :", mapVetements);
+console.log("mapVetements", );
+
+
+let text = "";
+mapVetements.forEach(function(value, key){
+  text += key + ' = ' + value + "\n ";
+});
+console.log(text);
+
+//la méthode has() vérifie l'éxistence d'une clé dans la map
+//attention à la casse. Il faut respecter les majuscule et les minuscule
+console.log("es-ce qu'il ya des t-shirt? :", mapVetements.has("t-shirt"));
+
+let couplesMap = mapVetements.entries();
+console.log("couplesMap :", couplesMap);
+
+for(let couple of couplesMap) {
+  console.log(couplesMap)
+};
+
+let valeurs = mapVetements.values();
+console.log("valeursnmap :", valeurs)
